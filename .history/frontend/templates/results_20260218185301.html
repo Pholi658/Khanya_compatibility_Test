@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Compatibility Results</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="results-container">
+    <h1>Compatibility Score</h1>
+    <h2 id="overall-score">0%</h2>
+    <h3 id="overall-label">Loading...</h3>
+
+    <div class="buttons">
+        <button onclick="toggleDetails()">View Detailed Section Results</button>
+        <button onclick="downloadTXT()">Download TXT</button>
+        <button onclick="shareResults()">Share on Social Media</button>
+    </div>
+
+    <div id="details" style="display:none;"></div>
+</div>
+
+<script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+<script src="/static/script.js"></script>
+</body>
+</html>

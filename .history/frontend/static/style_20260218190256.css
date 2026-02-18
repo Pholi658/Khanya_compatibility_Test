@@ -1,0 +1,112 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9; /* adjust per palette */
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.welcome-container, .results-container {
+    margin-top: 50px;
+}
+
+.logo {
+    width: 150px;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 12px 25px;
+    margin: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #6C63FF; /* primary color */
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #5a4ddf;
+}
+
+.flashcard-container {
+    perspective: 1000px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
+
+.flashcard {
+    background-color: #ffffff;
+    border-radius: 20px;
+    width: 400px;
+    padding: 30px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+.flashcard.slide-off {
+    transform: translateX(100%) rotateY(20deg);
+    opacity: 0;
+}
+
+.choices button {
+    width: 60px;
+}
+.results-container {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #f9f9f9; /* Light background */
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    font-family: 'Helvetica', sans-serif;
+    text-align: center;
+    color: #333;
+    position: relative;
+    overflow: hidden;
+}
+
+.results-container h1 {
+    color: #4B0082; /* Branding color */
+    margin-bottom: 10px;
+}
+
+.results-container h2 {
+    font-size: 48px;
+    margin: 0;
+    color: #FF4500; /* Highlight score */
+}
+
+.results-container h3 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.category-card {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 15px;
+    margin: 10px 0;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.buttons button {
+    margin: 5px;
+    padding: 10px 15px;
+    border-radius: 12px;
+    border: none;
+    background: #4B0082;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.buttons button:hover {
+    background: #FF4500;
+}

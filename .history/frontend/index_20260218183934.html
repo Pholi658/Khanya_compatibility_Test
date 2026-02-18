@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Couples Compatibility Tool</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="welcome-container">
+        <img src="/static/logo.png" alt="Logo" class="logo">
+        <h1>Welcome to the Compatibility Tool</h1>
+        <p>Compare your relationship alignment with your partner.</p>
+        <button onclick="startTest()">Start Test</button>
+    </div>
+
+    <script>
+        function startTest(){
+            // For simplicity, we'll pass dummy IDs
+            sessionStorage.setItem('user_id', 'user1');
+            sessionStorage.setItem('partner_id', 'user2');
+            window.location.href = "/questions";
+        }
+    </script>
+</body>
+</html>
