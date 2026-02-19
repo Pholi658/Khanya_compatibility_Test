@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+    <h2>Relationship Readiness Assessment</h2>
+    <p>Reflect honestly. Your partner will complete the same reflection.</p>
+
+    <button onclick="start()">Start Assessment</button>
+</div>
+
+<script>
+async function start(){
+    const res = await fetch("http://127.0.0.1:8000/create-session");
+    const data = await res.json();
+    localStorage.setItem("session", data.session_id);
+    window.location = "assessment.html";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card" id="content">
+    <h2>Your reflection is complete</h2>
+    <p>Invite your partner to complete theirs.</p>
+
+    <button onclick="copyLink()">Copy Invite Link</button>
+    <button onclick="shareWhatsApp()">Send via WhatsApp</button>
+    <button onclick="viewResults()">View My Results</button>
+</div>
+<div class="card">
+    <h3>Relationship Insights</h3>
+    <div id="insights"></div>
+</div>
+
+<script>
+const session = localStorage.getItem("session");
+
+function copyLink(){
+    const link = location.origin + "?session=" + session;
+    navigator.clipboard.writeText(link);
+    alert("Link copied!");
+}
+
+function shareWhatsApp(){
+    const link = location.origin + "?session=" + session;
+    window.open(`https://wa.me/?text=${encodeURIComponent(link)}`);
+}
+
+async function viewResults(){
+    const answers = JSON.parse(localStorage.getItem("answers"));
+
+    const res = await fetch("http://127.0.0.1:8000/calculate", {
+        method:"POST",
+        headers:{"Content-Type":"application/json"},
+        body: JSON.stringify({answers})
+    });
+    
+
+    const data = await res.json();
+
+    document.getElementById("content").innerHTML =
+    `<h2>Compatibility Insight</h2>
+     <p><strong>Overall Alignment:</strong> ${data.overall}</p>
+     <button onclick="shareScore(${data.overall})">Share Score</button>
+    `;
+}
+
+function shareScore(score){
+    const text = `We scored ${score} on our compatibility assessment ❤️`;
+    window.open(`https://wa.me/?text=${encodeURIComponent(text)}`);
+}
+</script>
+
+</body>
+</html>

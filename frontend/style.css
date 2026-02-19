@@ -1,0 +1,68 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f7fb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card {
+    background: white;
+    padding: 40px;
+    width: 420px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    animation: slideIn .4s ease;
+}
+
+h2 {
+    text-align: center;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #6C63FF;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.progress {
+    height: 6px;
+    background: #ddd;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.progress-bar {
+    height: 100%;
+    background: #6C63FF;
+    border-radius: 10px;
+    width: 0%;
+}
+
+.option {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-top: 8px;
+    cursor: pointer;
+}
+
+.option:hover {
+    background: #f0f0ff;
+}
+
+@keyframes slideIn {
+    from { transform: translateX(40px); opacity:0; }
+    to { transform: translateX(0); opacity:1; }
+}

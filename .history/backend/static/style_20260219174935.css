@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: white;
+    margin: 0;
+}
+
+.center {
+    text-align: center;
+    margin-top: 80px;
+}
+
+.card {
+    max-width: 420px;
+    margin: 40px auto;
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 18px;
+    text-align: center;
+    animation: slide 0.4s ease;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #22c55e;
+    color: white;
+    margin: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #16a34a;
+}
+
+@keyframes slide {
+    from { transform: translateX(60px); opacity: 0;}
+    to { transform: translateX(0); opacity: 1;}
+}

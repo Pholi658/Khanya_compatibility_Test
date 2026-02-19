@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card">
+    <div class="progress"><div class="progress-bar" id="bar"></div></div>
+
+    <h2 id="section"></h2>
+    <p id="context" style="color:#777;font-size:14px;"></p>
+
+    <p id="statement" style="margin-top:15px;"></p>
+     <button id="backBtn" onclick="goBack()" style="display:none;margin-bottom:10px;">
+← Back
+</button>
+    <div class="option" onclick="answer(1)">Rarely true for me</div>
+    <div class="option" onclick="answer(2)">Sometimes true</div>
+    <div class="option" onclick="answer(3)">Mostly true with effort</div>
+    <div class="option" onclick="answer(4)">Consistently true for me</div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
